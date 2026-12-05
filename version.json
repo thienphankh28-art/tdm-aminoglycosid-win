@@ -1,9 +1,9 @@
 {
-  "version": "V.2.9.7",
+  "version": "V.2.9.8",
   "extra_files": {
     "tdm_engine.pyd": {
-      "sha256": "1f5ad3f962e3a272d7ad37f0978c8590d0798e44cac4aa6b5f076b9ce1ac1926",
-      "size": 4341760
+      "sha256": "f4190a81442ec540dd1cfacae5502b52abdb4878f72598aad15a7a658d69f463",
+      "size": 4935680
     }
   }
 }
